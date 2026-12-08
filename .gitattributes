@@ -1,0 +1,6 @@
+# Keep the Packagist (composer) dist archive PHP-only
+/src export-ignore
+/tests export-ignore
+/Cargo.toml export-ignore
+/Cargo.lock export-ignore
+/target export-ignore

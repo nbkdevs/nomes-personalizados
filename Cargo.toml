@@ -1,0 +1,22 @@
+[package]
+name = "nomes-personalizados"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Nomes personalizados para nick: gera nomes estilosos com letras Unicode (bolha, gótica, cursiva) e molduras como ꧁ ꧂ para Free Fire, Discord, TikTok. Biblioteca + CLI, sem dependências."
+license = "MIT"
+authors = ["Fonte de Letra <nbkdevs@gmail.com>"]
+homepage = "https://fontedeletra.com/letras-diferentes/nomes-personalizados/"
+repository = "https://github.com/nbkdevs/nomes-personalizados"
+documentation = "https://docs.rs/nomes-personalizados"
+readme = "README.md"
+keywords = ["nick", "unicode", "fancy-text", "nomes", "free-fire"]
+categories = ["text-processing", "command-line-utilities"]
+include = ["/src/**/*.rs", "/tests/**/*.rs", "/Cargo.toml", "/README.md", "/LICENSE"]
+
+[lib]
+name = "nomes_personalizados"
+
+[[bin]]
+name = "nomes-personalizados"
+path = "src/main.rs"
