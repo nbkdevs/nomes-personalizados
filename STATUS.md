@@ -12,3 +12,10 @@ State: PUBLISHED 8 Dec 2026 (PKT): GitHub, crates.io and docs.rs live. Packagist
 
 Local checks: cargo test 6 + 1 doctest pass, no warnings, `cargo package` verified (9 files), `cargo doc` shows the anchor;
 `composer validate --strict` valid, PHP test script 10/10. `.gitattributes` keeps the Packagist dist archive PHP-only.
+
+## Store/registry submissions (Dec 8, 2026)
+- RubyGems: https://rubygems.org/gems/espaco-invisivel (Live)
+- Packagist: https://packagist.org/packages/fontedeletra/nomes-personalizados (Live)
+- Firefox Add-ons: https://addons.mozilla.org/en-US/firefox/addon/fontes-para-bio/ (Pending Review)
+- Edge Add-ons: store ID 0RDCK9GPR27J (Pending Review)
+- Chrome Web Store theme: https://chromewebstore.google.com/detail/haeihemkpabhadkelpcggfoaahanmkec (Pending Review)
