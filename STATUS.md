@@ -28,9 +28,7 @@ Local checks: cargo test 6 + 1 doctest pass, no warnings, `cargo package` verifi
 | 29 | Socket Dev (Packagist) | https://socket.dev/composer/package/fontedeletra/nomes-personalizados | yes | nofollow |
 | 33 | deps.dev (crates.io) | https://deps.dev/cargo/nomes-personalizados | yes | nofollow |
 | 37 | Ecosyste.ms Packages (Packagist) | https://packages.ecosyste.ms/registries/packagist.org/packages/fontedeletra%2Fnomes-personalizados | yes | README anchors none (dofollow); Homepage nofollow |
-| 51 | Aikido Intel (Cargo) | https://intel.aikido.dev/packages/cargo/nomes-personalizados | no | - |
-| 52 | Aikido Intel (Packagist) | https://intel.aikido.dev/packages/packagist/fontedeletra/nomes-personalizados | no | - |
-| 55 | Ecosyste.ms Repos | https://repos.ecosyste.ms/hosts/GitHub/repositories/nbkdevs%2Fnomes-personalizados | no | - |
 
 Checked, nothing for this page: lib.rs (server error "autoindex-wait timed out", still processing), Snyk cargo/composer (404), ecosyste crates (404), phppackages.org (301 to a gambling site, dead).
-Client sheet totals: 53 platform rows = 51 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14).
+Removed (9 Dec 2026, PKT, approved by Nazzal): the auto-indexed rows that did not link to fontedeletra.com (piwheels, Snyk, pepy.tech, BestGems, Bundlephobia, npmgraph, Aikido Intel, Ecosyste.ms Repos) were deleted from the client sheet.
+Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14). Auto-indexed entries kept: 24 (rows 17-40).
