@@ -36,3 +36,8 @@ Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4
 ## Re-check (10 Dec 2026, 9:34 AM PKT)
 - Row 41 lib.rs: Live. https://lib.rs/crates/nomes-personalizados now shows the crate. Site links -> /letras-diferentes/nomes-personalizados/: "Home (fontedeletra.com)" rel="nofollow ugc"; README "Nomes personalizados" / "Nome personalizado" rel="noopener ugc nofollow". Link Type set to Nofollow. Appended to client sheet.
 Client sheet totals: 39 platform rows = 37 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14).
+
+## Re-check (10 Dec 2026, 4:23 PM PKT)
+- docs.rs, crates.io (headless), Packagist, jsDelivr gh, Socket (crates/composer), deps.dev cargo, Ecosyste.ms Packagist, lib.rs: all load and still link to /letras-diferentes/nomes-personalizados/.
+- No new auto-indexed mirror that links to the site was found (checked Gemdocs, gem.wtf, packagist.jp, Skypack, cdnjs, esm.sh, moiva.io which now redirects to a gambling site).
+Client sheet totals: 39 platform rows = 37 marked Live, 2 Pending Review (Firefox row 4, Libraries.io row 14). Of the 37 Live, npm.io (row 15) is broken (404).
