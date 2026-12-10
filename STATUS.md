@@ -23,21 +23,24 @@ Local checks: cargo test 6 + 1 doctest pass, no warnings, `cargo package` verifi
 ## Auto-indexed pages added (9 Dec 2026, PKT)
 | Sheet row | Platform | Item URL | Site link -> /letras-diferentes/nomes-personalizados/ | rel |
 |---|---|---|---|---|
-| 21 | jsDelivr (GitHub) | https://www.jsdelivr.com/package/gh/nbkdevs/nomes-personalizados | yes | nofollow |
-| 28 | Socket Dev (crates.io) | https://socket.dev/cargo/package/nomes-personalizados | yes | nofollow ugc |
-| 29 | Socket Dev (Packagist) | https://socket.dev/composer/package/fontedeletra/nomes-personalizados | yes | nofollow |
-| 33 | deps.dev (crates.io) | https://deps.dev/cargo/nomes-personalizados | yes | nofollow |
-| 37 | Ecosyste.ms Packages (Packagist) | https://packages.ecosyste.ms/registries/packagist.org/packages/fontedeletra%2Fnomes-personalizados | yes | README anchors none (dofollow); Homepage nofollow |
+| 20 | jsDelivr (GitHub) | https://www.jsdelivr.com/package/gh/nbkdevs/nomes-personalizados | yes | nofollow |
+| 27 | Socket Dev (crates.io) | https://socket.dev/cargo/package/nomes-personalizados | yes | nofollow ugc |
+| 28 | Socket Dev (Packagist) | https://socket.dev/composer/package/fontedeletra/nomes-personalizados | yes | nofollow |
+| 32 | deps.dev (crates.io) | https://deps.dev/cargo/nomes-personalizados | yes | nofollow |
+| 36 | Ecosyste.ms Packages (Packagist) | https://packages.ecosyste.ms/registries/packagist.org/packages/fontedeletra%2Fnomes-personalizados | yes | README anchors none (dofollow); Homepage nofollow |
 
 Checked, nothing for this page: lib.rs (server error "autoindex-wait timed out", still processing), Snyk cargo/composer (404), ecosyste crates (404), phppackages.org (301 to a gambling site, dead).
 Removed (9 Dec 2026, PKT, approved by Nazzal): the auto-indexed rows that did not link to fontedeletra.com (piwheels, Snyk, pepy.tech, BestGems, Bundlephobia, npmgraph, Aikido Intel, Ecosyste.ms Repos) were deleted from the client sheet.
-Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14). Auto-indexed entries kept: 24 (rows 17-40).
+Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14). Auto-indexed entries kept: 25 (rows 16-40, including lib.rs).
 
 ## Re-check (10 Dec 2026, 9:34 AM PKT)
 - Row 41 lib.rs: Live. https://lib.rs/crates/nomes-personalizados now shows the crate. Site links -> /letras-diferentes/nomes-personalizados/: "Home (fontedeletra.com)" rel="nofollow ugc"; README "Nomes personalizados" / "Nome personalizado" rel="noopener ugc nofollow". Link Type set to Nofollow. Appended to client sheet.
-Client sheet totals: 39 platform rows = 37 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14).
+Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14).
 
 ## Re-check (10 Dec 2026, 4:23 PM PKT)
 - docs.rs, crates.io (headless), Packagist, jsDelivr gh, Socket (crates/composer), deps.dev cargo, Ecosyste.ms Packagist, lib.rs: all load and still link to /letras-diferentes/nomes-personalizados/.
 - No new auto-indexed mirror that links to the site was found (checked Gemdocs, gem.wtf, packagist.jp, Skypack, cdnjs, esm.sh, moiva.io which now redirects to a gambling site).
-Client sheet totals: 39 platform rows = 37 marked Live, 2 Pending Review (Firefox row 4, Libraries.io row 14). Of the 37 Live, npm.io (row 15) is broken (404).
+Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14).
+
+## Change (10 Dec 2026, 4:51 PM PKT, approved by Nazzal)
+- npm.io row deleted from the client sheet (404 as of 10 Dec); rows below moved up one, so lib.rs is now row 40.
