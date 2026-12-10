@@ -32,3 +32,7 @@ Local checks: cargo test 6 + 1 doctest pass, no warnings, `cargo package` verifi
 Checked, nothing for this page: lib.rs (server error "autoindex-wait timed out", still processing), Snyk cargo/composer (404), ecosyste crates (404), phppackages.org (301 to a gambling site, dead).
 Removed (9 Dec 2026, PKT, approved by Nazzal): the auto-indexed rows that did not link to fontedeletra.com (piwheels, Snyk, pepy.tech, BestGems, Bundlephobia, npmgraph, Aikido Intel, Ecosyste.ms Repos) were deleted from the client sheet.
 Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14). Auto-indexed entries kept: 24 (rows 17-40).
+
+## Re-check (10 Dec 2026, 9:34 AM PKT)
+- Row 41 lib.rs: Live. https://lib.rs/crates/nomes-personalizados now shows the crate. Site links -> /letras-diferentes/nomes-personalizados/: "Home (fontedeletra.com)" rel="nofollow ugc"; README "Nomes personalizados" / "Nome personalizado" rel="noopener ugc nofollow". Link Type set to Nofollow. Appended to client sheet.
+Client sheet totals: 39 platform rows = 37 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14).
